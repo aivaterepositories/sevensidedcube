@@ -1,7 +1,7 @@
 'use client';
 
 import {
-  Cube,
+  Box,
   Zap,
   Brain,
   Lock,
@@ -25,7 +25,7 @@ export default function Home() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <div className="relative w-8 h-8">
-                <Cube className="w-8 h-8 text-primary animate-float" strokeWidth={2} />
+                <Box className="w-8 h-8 text-primary animate-float" strokeWidth={2} />
               </div>
               <span className="text-xl font-bold">SevenSidedCube</span>
             </div>
@@ -233,7 +233,7 @@ export default function Home() {
             {/* Feature 7 */}
             <div className="glass glow-card glass-hover rounded-2xl p-8 cursor-pointer group">
               <div className="w-14 h-14 bg-orange-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-150">
-                <Cube className="w-7 h-7 text-orange-400" strokeWidth={2} />
+                <Box className="w-7 h-7 text-orange-400" strokeWidth={2} />
               </div>
               <h3 className="text-2xl font-bold mb-3">Infinite Scale</h3>
               <p className="text-gray-400 leading-relaxed">
@@ -360,7 +360,7 @@ export default function Home() {
 
           <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10">
             <div className="flex items-center gap-2 mb-4 md:mb-0">
-              <Cube className="w-6 h-6 text-primary" strokeWidth={2} />
+              <Box className="w-6 h-6 text-primary" strokeWidth={2} />
               <span className="font-bold">SevenSidedCube</span>
             </div>
             <p className="text-gray-500 text-sm">
